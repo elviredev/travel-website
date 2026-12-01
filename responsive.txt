@@ -1,0 +1,199 @@
+========== HEADER & NAV ==========
+🔹.nav__logo
+TRAVEL
+
+🔹.nav__menu-logo
+TRAVEL
+
+🔹.nav__link
+Home - Explore - Destination - Contact
+
+🔹.nav__button
+Register Now
+
+🔹.nav__social-title
+Follow
+
+🔹.nav__social-link
+https://www.instagram.com/
+https://www.facebook.com/
+https://x.com/
+
+
+========== HOME SECTION ==========
+🔹.home__title
+Overseas <br> 
+Holiday <br> 
+Solutions.
+
+🔹.home__button
+Get Started
+
+🔹.home__booked
+Booked by over <br> 
+10K+ people
+
+🔹.home__tag
+Forest - Mountain - Beach
+
+
+========== TOUR SECTION ==========
+🔹.section__subtitle
+Tour
+
+🔹.section__title
+Come here and explore the beautiful places here.
+
+🔹.button
+Explore more
+
+🔹.tour__name
+Indonesia
+Thailand
+Iceland
+Switzerland
+
+🔹.tour__link
+See more
+
+
+========== EXPLORE SECTION ==========
+🔹.section__subtitle
+Explore
+
+🔹.section__title
+Our tailored destinations <br>
+just for you
+
+🔹.explore__description
+Experience the difference with our exceptional and personalized 
+service! We prioritize each customer's unique needs.
+
+🔹.explore__name
+Waterfall
+Beach
+Forest
+Mountain
+
+🔹.explore__button
+See Details
+
+
+========== DESTINATION SECTION ==========
+🔹.section__subtitle
+Destination
+
+🔹.section__title
+Discover our most <br> 
+popular tours!
+
+🔹.destination__description
+We recommend several beautiful tourist attractions in certain countries, 
+please choose your favorite tourist attraction.
+
+🔹.destination__name 🔹.destination__location 🔹.destination__price
+Cemara Hill
+Tokyo, Japan
+$280 / Trip
+
+Mountain Raja
+Wuhan, China
+$230 / Trip
+
+Kaje Beach
+Agde, France
+$200 / Trip
+
+Bambu Waterfall
+Bali, Indonesia
+$150 / Trip
+
+🔹.destination__rating
+4.5/5
+
+🔹.destination__button
+Explore more
+
+
+========== STEPS SECTION ==========
+🔹.section__subtitle
+How it works
+
+🔹.section__title
+Ticket ordering process
+
+🔹.steps__title 🔹.steps__description
+Find your destination
+Embark a journey to discover your dream destination, where adventure and relaxation await
+
+Book a ticket
+Ensure a smooth travel experience by booking tickets to your preferred destination via our booking platform
+
+Make payment
+We offer a variety of payment options to meet your preferences and ensure a hassle free transaction process
+
+Explore destination
+You'll be immersed in a captivating tapestry of sights, sounds and tastes, as you wind your way through the ancient streets
+
+
+========== EXPERIENCE SECTION ==========
+🔹.section__subtitle
+Experience
+
+🔹.section__title
+Explore your favorite places
+and book your tickets now
+
+🔹.experience__description
+Start planning your trip to Bosnia and Herzegovina today!
+
+🔹.experience__button
+Craft my trip
+
+
+========== FOOTER ==========
+🔹.footer__logo
+TRAVEL
+
+🔹.footer__description
+Don't miss out on our interesting promotions, please follow our social 
+media so you don't miss out on other interesting information.
+
+🔹.footer__contact-link - href
+travelnow@gmail.com
+mailto:travelnow@gmail.com
+
++387 555 666 000
+tel:+387555666000
+
+🔹.footer__title
+Links
+
+🔹.footer__link
+Places 
+Experiences 
+How it work 
+Why us 
+Craft my trip
+
+🔹.footer__subtitle 🔹.footer__based-info
+Based in
+Alexander, France
+
+🔹.footer__based-info
+Pikolo, ING
+
+🔹.footer__subtitle
+Follow
+
+🔹.footer__social-link
+https://www.linkedin.com/
+https://www.instagram.com/
+https://www.facebook.com/
+https://x.com/
+
+🔹.footer__copy
+© All Rights Reserved By Bedimcode
+
+🔹.footer__privacy
+Privacy Policy - Term of Service
